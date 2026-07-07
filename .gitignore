@@ -1,0 +1,10 @@
+# 日志文件
+*.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 调试截图
+debug_*.png
